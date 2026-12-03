@@ -1,0 +1,29 @@
+{
+  "run_id": "88cf65b71d55404c889a864deb51d496",
+  "task": "What are the main export markets for Indian spices? Cite sources.",
+  "student_number": "TEST-0027",
+  "report": "The main export markets for Indian spices include the USA, China, UAE, Bangladesh, Saudi Arabia, the UK, and Europe [https://www.indianspices.com/]. The USA was the leading destination for India's spice exports during April-June 2026-27, accounting for a 14.98% share worth US$ 164.48 million [https://www.ibef.org/exports/spice-industry-india]. Other significant markets include the UAE, China, and the UK [https://pratapenterprises.co.in/blog/indian-spice-export-markets]. The Spices Board, an Indian government agency, plays a crucial role in promoting and regulating the export of Indian spices [https://en.wikipedia.org/wiki/Spices_Board_of_India]. The board is headquartered in Kochi and serves as an international link between Indian exporters and importers abroad [https://www.indianspices.com/]. Additionally, the USA is the most important individual destination for Indian spices, accounting for 14% of export value in 2025-26 [https://www.intoglo.com/blog/spices-export-from-india]. These findings highlight the diverse and significant export markets for Indian spices, with the USA and the UAE being particularly important [https://www.facebook.com/kdSushma/videos/did-you-know-70-of-the-worlds-spices-come-from-india-india-exported-spices-worth/1155885297413220/].\n\nSources:\n- https://www.indianspices.com/\n- https://www.ibef.org/exports/spice-industry-india\n- https://pratapenterprises.co.in/blog/indian-spice-export-markets\n- https://en.wikipedia.org/wiki/Spices_Board_of_India\n- https://www.intoglo.com/blog/spices-export-from-india",
+  "sources": [
+    "https://www.indianspices.com/",
+    "https://www.ibef.org/exports/spice-industry-india",
+    "https://pratapenterprises.co.in/blog/indian-spice-export-markets",
+    "https://en.wikipedia.org/wiki/Spices_Board_of_India",
+    "https://www.intoglo.com/blog/spices-export-from-india"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "tool": "serpapi_search",
+      "input": {
+        "query": "main export markets for Indian spices"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "wikipedia",
+      "input": {
+        "query": "Indian spices export"
+      }
+    }
+  ]
+}
