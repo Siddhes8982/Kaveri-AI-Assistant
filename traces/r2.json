@@ -1,0 +1,35 @@
+{
+  "run_id": "302e765f91f443e0a229c04d7edf51bf",
+  "task": "What is retrieval-augmented generation, and who introduced it? Cite sources.",
+  "student_number": "TEST-0027",
+  "report": "Retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources. [https://en.wikipedia.org/wiki/Retrieval-augmented_generation]\n\nWith RAG, LLMs first refer to a specified set of documents, then respond to user queries. [https://www.ibm.com/think/topics/retrieval-augmented-generation]\n\nThese documents supplement information from the LLM's pre-existing training data. [https://en.wikipedia.org/wiki/Retrieval-augmented_generation]\n\nThis allows LLMs to use non-public, domain-specific, or updated information that is not available in the LLM's original training data. [https://en.wikipedia.org/wiki/Retrieval-augmented_generation]\n\nFor example, this enables LLM-based chatbots to access internal company data or generate responses based on authoritative sources. [https://www.ibm.com/think/topics/retrieval-augmented-generation]\n\nThe technique was first proposed in 2020 and has since become a widely adopted approach in modern AI systems. [https://en.wikipedia.org/wiki/Retrieval-augmented_generation]\n\nRAG enhances the capabilities of language models by integrating external information, improving the accuracy and relevance of generated content. [https://www.ibm.com/think/topics/retrieval-augmented-generation]\n\nIt has been used in various applications, including question answering and text summarization, to provide more accurate and contextually relevant responses. [https://www.ibm.com/think/topics/retrieval-augmented-generation]\n\nRAG is particularly useful in knowledge-intensive scenarios or domain-specific applications that require knowledge that's continually updating. [https://www.promptingguide.ai/research/rag]\n\nThe initial implementation of RAG focused on using a knowledge base to enhance the T5 model, but subsequent work has explored different knowledge sources and integration strategies. [https://aws.amazon.com/what-is/retrieval-augmented-generation/]\n\nSources:\n- https://en.wikipedia.org/wiki/Retrieval-augmented_generation\n- https://www.ibm.com/think/topics/retrieval-augmented-generation\n- https://www.promptingguide.ai/research/rag\n- https://aws.amazon.com/what-is/retrieval-augmented-generation/",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+    "https://www.ibm.com/think/topics/retrieval-augmented-generation",
+    "https://www.promptingguide.ai/research/rag",
+    "https://aws.amazon.com/what-is/retrieval-augmented-generation/"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "tool": "wikipedia",
+      "input": {
+        "query": "Retrieval-Augmented Generation"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "serpapi_search",
+      "input": {
+        "query": "Retrieval-augmented generation introduction"
+      }
+    },
+    {
+      "step": 3,
+      "tool": "wikipedia",
+      "input": {
+        "query": "Retrieval-augmented generation"
+      }
+    }
+  ]
+}

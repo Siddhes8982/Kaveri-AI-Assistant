@@ -1,0 +1,25 @@
+{
+  "turns": [
+    {
+      "id": "t1",
+      "question": "What was the total revenue from customers in Germany in 2024?",
+      "sql": "SELECT ROUND(SUM(o.total_amount), 2) AS revenue FROM orders AS o JOIN customers AS c ON o.customer_id = c.customer_id WHERE c.country = 'Germany' AND o.order_date >= '2024-01-01' AND o.order_date < '2025-01-01'",
+      "answer_value": 112556.21,
+      "answer": "112556.21"
+    },
+    {
+      "id": "t2",
+      "question": "And in 2023?",
+      "sql": "SELECT ROUND(SUM(o.total_amount), 2) AS revenue FROM orders AS o JOIN customers AS c ON o.customer_id = c.customer_id WHERE c.country = 'Germany' AND o.order_date >= '2023-01-01' AND o.order_date < '2024-01-01'",
+      "answer_value": 114486.24,
+      "answer": "114486.24"
+    },
+    {
+      "id": "t3",
+      "question": "Which product earned the most from them that year?",
+      "sql": "SELECT p.product_name AS answer_value, ROUND(SUM(oi.line_total), 2) AS revenue FROM order_items AS oi JOIN products AS p ON oi.product_id = p.product_id JOIN orders AS o ON oi.order_id = o.order_id JOIN customers AS c ON o.customer_id = c.customer_id WHERE c.country = 'Germany' AND o.order_date >= '2023-01-01' AND o.order_date < '2024-01-01' AND o.status <> 'cancelled' GROUP BY p.product_name ORDER BY revenue DESC LIMIT 1",
+      "answer_value": "Leather Handbag",
+      "answer": "Leather Handbag"
+    }
+  ]
+}

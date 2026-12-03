@@ -1,0 +1,30 @@
+{
+  "run_id": "ecc622beadfd40e68291988121347e9f",
+  "task": "Research vector databases and compare three approaches, citing sources.",
+  "student_number": "TEST-0027",
+  "report": "Vector databases offer an intuitive way to find similar objects, answer complex questions, and understand the hidden context of complex data [https://learn.microsoft.com/en-us/data-engineering/playbook/solutions/vector-database/]. They store and retrieve embeddings of data in vector space, enabling users to search for records semantically similar to a given input, unlike traditional databases which primarily look up records by exact match [https://en.wikipedia.org/wiki/Vector_database]. Four approaches dominate production systems: flat indexes, HNSW, IVF, and DiskANN [https://www.splunk.com/en_us/blog/artificial-intelligence/vector-database-architectures.html].\n\nFlat indexes are simple and straightforward, storing vectors in a single, flat structure [https://learn.microsoft.com/en-us/data-engineering/playbook/solutions/vector-database/]. HNSW (Hierarchical Navigable Small World) is a more complex approach that uses a hierarchical structure to improve search efficiency [https://medium.com/@fraidoonomarzai99/vector-databases-complete-guide-d3ce4d699488]. IVF (Inverted File) combines vector quantization with inverted file indexing to balance between memory usage and search speed [https://www.splunk.com/en_us/blog/artificial-intelligence/vector-database-architectures.html]. DiskANN is designed for large-scale datasets, using disk-based storage to handle the vast number of vectors [https://www.splunk.com/en_us/blog/artificial-intelligence/vector-database-architectures.html].\n\nSources:\n- https://learn.microsoft.com/en-us/data-engineering/playbook/solutions/vector-database/\n- https://medium.com/@fraidoonomarzai99/vector-databases-complete-guide-d3ce4d699488\n- https://www.databricks.com/blog/what-is-vector-database\n- https://www.splunk.com/en_us/blog/artificial-intelligence/vector-database-architectures.html\n- https://www.intersystems.com/resources/what-are-vector-databases-and-how-do-they-work/\n- https://en.wikipedia.org/wiki/Vector_database",
+  "sources": [
+    "https://learn.microsoft.com/en-us/data-engineering/playbook/solutions/vector-database/",
+    "https://medium.com/@fraidoonomarzai99/vector-databases-complete-guide-d3ce4d699488",
+    "https://www.databricks.com/blog/what-is-vector-database",
+    "https://www.splunk.com/en_us/blog/artificial-intelligence/vector-database-architectures.html",
+    "https://www.intersystems.com/resources/what-are-vector-databases-and-how-do-they-work/",
+    "https://en.wikipedia.org/wiki/Vector_database"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "tool": "serpapi_search",
+      "input": {
+        "query": "vector databases approaches"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "wikipedia",
+      "input": {
+        "query": "vector database"
+      }
+    }
+  ]
+}
